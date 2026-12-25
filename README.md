@@ -37,6 +37,3 @@ Designed and simulated a 4-bit Arithmetic Logic Unit (ALU) using Verilog HDL. Th
 - Testbench development
 - Functional simulation and waveform analysis
 
-## Author
-Aditi Srivastava  
-B.Tech Electronics Engineering (VLSI Design)
